@@ -74,7 +74,7 @@ Whether it's proving a theorem, optimizing a kernel, designing distributed infra
 *"Research-minded engineer with too many interests."* <br>
 *"Always learning."*
 
-<img width="1024" height="512" alt="einstein-quote" src="[https://github.com/user-attachments/assets/f9991234-cf6f-4d6f-a2ee-6eb0cf6a7092](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fspqqhv2v11z51.jpg)" />
+<img width="1024" height="512" alt="einstein-quote" src="https://github.com/user-attachments/assets/f9991234-cf6f-4d6f-a2ee-6eb0cf6a7092](https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fspqqhv2v11z51.jpg"/>
 
 
 </p>
